@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "dgSpecHash": "dx4EUPni8ys=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.\r\n  Host desconocido. (api.nuget.org:443)\r\n  Host desconocido.",
+      "projectPath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "filePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.\r\n  Host desconocido. (api.nuget.org:443)\r\n  Host desconocido.",
+      "projectPath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "filePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.\r\n  Host desconocido. (api.nuget.org:443)\r\n  Host desconocido.",
+      "projectPath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "filePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.\r\n  Host desconocido. (api.nuget.org:443)\r\n  Host desconocido.",
+      "projectPath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "filePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error al obtener los datos de vulnerabilidad del paquete: No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\IDEAPAD\\Desktop\\Code\\VS Code\\C-Sharp-main\\C-Sharp-main\\Programacion-Objetos\\LINQXML\\LINQXML\\LINQXML.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
